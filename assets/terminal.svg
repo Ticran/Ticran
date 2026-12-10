@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-labelledby="t">
+<title id="t">Terminal: Cristian Andrada, Full Stack Developer (ITBA), Río Cuarto, Argentina. Freelancing and open to Junior roles. Projects: Vidri, Mueblería, Gym Manager, Vaciamiento.</title>
+<style>
+text { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 20px; }
+.prompt { fill: #3fb950; font-weight: 700; }
+.cmd { fill: #e6edf3; }
+.name { fill: #ffa657; font-weight: 700; }
+.info { fill: #9da7b3; }
+.status { fill: #3fb950; }
+.dir { fill: #79c0ff; font-weight: 700; }
+.title { fill: #8b949e; font-size: 14px; }
+.cover { fill: #0d1117; transform-box: fill-box; transform-origin: right; transform: scaleX(0); }
+.cursor { fill: #e6edf3; animation: blink 1s steps(1) infinite; }
+.out { animation: show .01s linear both; }
+@keyframes type { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes show { from { opacity: 0; } to { opacity: 1; } }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="719" height="339" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="22" cy="21" r="6" fill="#ff5f56"/><circle cx="42" cy="21" r="6" fill="#ffbd2e"/><circle cx="62" cy="21" r="6" fill="#27c93f"/>
+<text x="360" y="26" class="title" text-anchor="middle">cristian@riocuarto: ~</text>
+<path d="M0 41H720" stroke="#30363d"/>
+<g class="out" style="animation-delay:0.50s"><text x="28" y="78" class="prompt" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >$</text></g>
+<g class="out" style="animation-delay:0.85s"><text x="52.0" y="78" class="cmd" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >whoami</text></g>
+<rect class="cover" x="52.0" y="60" width="74" height="25" style="animation:type 0.43s steps(6) 0.85s both"/>
+<g class="out" style="animation-delay:1.53s"><text x="28" y="108" class="name" textLength="192" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Cristian Andrada</text></g>
+<g class="out" style="animation-delay:1.53s"><text x="28" y="138" class="info" textLength="528" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Full Stack Developer (ITBA) · Río Cuarto, AR</text></g>
+<g class="out" style="animation-delay:2.13s"><text x="28" y="178" class="prompt" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >$</text></g>
+<g class="out" style="animation-delay:2.48s"><text x="52.0" y="178" class="cmd" textLength="168" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >cat status.txt</text></g>
+<rect class="cover" x="52.0" y="160" width="170" height="25" style="animation:type 1.00s steps(14) 2.48s both"/>
+<g class="out" style="animation-delay:3.73s"><text x="28" y="208" class="status" textLength="408" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Freelancing · Open to Junior roles</text></g>
+<g class="out" style="animation-delay:4.33s"><text x="28" y="248" class="prompt" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >$</text></g>
+<g class="out" style="animation-delay:4.68s"><text x="52.0" y="248" class="cmd" textLength="144" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >ls projects/</text></g>
+<rect class="cover" x="52.0" y="230" width="146" height="25" style="animation:type 0.86s steps(12) 4.68s both"/>
+<g class="out" style="animation-delay:5.79s"><text x="28" y="278" class="dir" textLength="552" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >vidri/  muebleria/  gym-manager/  vaciamiento/</text></g>
+<g class="out" style="animation-delay:6.39s"><text x="28" y="318" class="prompt" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >$</text><rect class="cursor" x="52.0" y="301" width="12.0" height="22"/></g>
+</svg>

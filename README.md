@@ -1,171 +1,108 @@
-<!-- ===================== 1. HEADER ===================== -->
-
-<h1 align="center">Hi, I'm Cristian Andrada 👋</h1>
-
-<h3 align="center">Full Stack Developer in Training · Systems Analyst Student · Río Cuarto, Córdoba, Argentina</h3>
-
 <p align="center">
-  Systems Analyst student and Full Stack Developer in training, focused on web application development with JavaScript, React, Node.js and MongoDB. Currently building projects and looking for my first professional opportunity in web development.
+  <img src="assets/terminal.svg" width="720" alt="Cristian Andrada, Full Stack Developer (ITBA) from Río Cuarto, Argentina. Freelancing and open to Junior roles.">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cristian-andrada-a5706a31b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:candrada803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://cristianandrada.pages.dev"><img src="https://img.shields.io/badge/%E2%96%B6_Open_my_portfolio-641A23?style=for-the-badge" alt="Open my portfolio"></a>
+  <a href="https://www.linkedin.com/in/cristian-andrada-a5706a31b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:candrada803@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+## `$ cat about.md`
 
-<!-- ===================== 2. ABOUT ME ===================== -->
+I build web apps from the database to the screen, and I work as a freelance developer.
 
-## 👤 About Me
+- 🎓 **Full Stack Developer** course completed at **ITBA**
+- 📚 Studying **Systems Analysis** at **Universidad Nacional de Río Cuarto** (2023–2027)
+- 🗣️ Spanish (native) · English (basic)
 
-I'm Cristian Andrada, a Full Stack Developer in Training and Systems Analyst student based in Río Cuarto, Córdoba, Argentina.
+## `$ ls projects/`
 
-* 🎓 Currently studying **Systems Analysis** at the **Universidad Nacional de Río Cuarto (UNRC)**, 2023–2027
-* 💻 Currently working with **JavaScript**, **React**, **Node.js** and **MongoDB**
-* 🌱 Currently learning **Full Stack web development**, **REST APIs** and backend development
-* 🎯 Interested in **Frontend**, **Backend** and **Full Stack web development**
-* 🚀 Building my first professional experience through personal and academic projects
-* 🗣️ Languages: **Spanish (Native)** · **English (Basic)**
+<sub>Click a folder to open it.</sub>
 
----
-
-<!-- ===================== 3. TECH STACK ===================== -->
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Languages](https://skillicons.dev/icons?i=js)
-
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react)
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express)
-
-**Databases**
-
-![Databases](https://skillicons.dev/icons?i=mongodb)
-
-**Tools & Platforms**
-
-![Tools](https://skillicons.dev/icons?i=linux,git,github,npm)
-
----
-
-<!-- ===================== 4. FEATURED PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-### 💪 AppGym
-
-A web application for managing gym clients and their membership information.
-
-**Tech:** JavaScript · Node.js · Express.js · MongoDB
-**Status:** Completed
-**My role:** Full Stack development
-
-**Features**
-
-* Client management
-* CRUD operations
-* Client detail view
-* Membership fee and expiration management
-* REST API
-* MongoDB persistence
-
-📂 AppGym (https://github.com/Ticran/AppGym)
-
+<details open>
+<summary><b>📂 vidri/</b> · online stores for small businesses</summary>
 <br>
 
-### 🪑 Mueblería App
+An app where entrepreneurs run their own online store, with an admin panel for stock, orders and sales. *In development.*
 
-A web application for managing and displaying a furniture product catalog.
+<p>
+  <img src="assets/projects/vidri-desktop.webp" width="74%" alt="Vidri admin panel with sales and stock summary">
+  <img src="assets/projects/vidri-mobile.webp" width="18%" alt="Vidri on a phone">
+</p>
 
-**Tech:** HTML · CSS · JavaScript · Node.js · Express.js · React · MongoDB
-**Status:** In progress
-**My role:** Frontend and backend development, including implementation and bug fixing
+**Stack:** React · Node.js · Express · PostgreSQL · Mercado Pago · Cloudinary
 
-**Features**
+**[🌐 See Vidri](https://vidri-app.pages.dev/planes)**
 
-* Product catalog
-* Product detail pages
-* Shopping cart functionality
-* LocalStorage
-* Backend API
-* Product data management
-* MongoDB integration in progress
+</details>
 
-📂 muebleriaApp (https://github.com/Ticran/muebleriaApp)
-
+<details>
+<summary><b>📁 muebleria/</b> · full stack e-commerce, ITBA final project</summary>
 <br>
 
----
+Online furniture store built as a team (Group 11) for ITBA. It has login with user and admin roles, a shopping cart, real orders and an admin panel. I worked on the frontend and the backend.
 
-<!-- ===================== 5. CURRENT FOCUS ===================== -->
+<p>
+  <img src="assets/projects/muebleria-desktop.webp" width="74%" alt="Hermanos Jota admin panel for products">
+  <img src="assets/projects/muebleria-mobile.webp" width="18%" alt="Hermanos Jota home page on a phone">
+</p>
 
-## 🌱 Current Focus
+**Stack:** React · Node.js · Express · MongoDB · JWT
 
-**Currently learning**
+**[🌐 Live demo](https://muebleria-hermanos-jota-g11.vercel.app)** · **[💻 Code](https://github.com/Ticran/muebleriaApp)**
 
-* Full Stack web development
-* React
-* MongoDB
-* REST APIs
+<sub>The API runs on a free plan, so the first load can take about a minute.</sub>
 
-**Currently building**
+</details>
 
-* 🪑 **Mueblería App**
+<details>
+<summary><b>📁 gym-manager/</b> · it replaced a gym owner's notebook</summary>
+<br>
 
-**Next on my list**
+A gym owner kept members and payments in a notebook. This app manages members, charges the monthly fee with late surcharges and keeps each member's payment history.
 
-* Complete the MongoDB integration in my current project
-* Continue strengthening my frontend and backend skills
-* Gain my first professional experience in web development
+<p>
+  <img src="assets/projects/gym-manager-desktop.webp" width="74%" alt="Gym Manager dashboard with active members and payments">
+  <img src="assets/projects/gym-manager-mobile.webp" width="18%" alt="Gym Manager member list on a phone">
+</p>
 
----
+**Stack:** JavaScript · Node.js · Express · MongoDB · JWT
 
-<!-- ===================== 7. EDUCATION ===================== -->
+**[💻 Code](https://github.com/Ticran/AppGym)**
 
-## 🎓 Education
+</details>
 
-**Systems Analyst** — Universidad Nacional de Río Cuarto (UNRC)
-In progress · 2023 – 2027
+<details>
+<summary><b>📁 vaciamiento/</b> · an RPG you play with terminal commands</summary>
+<br>
 
-**Courses**
+A 2D narrative game about depending on AI. To find your missing sister, you have to use her computer with real terminal commands. *Chapter 1, in Spanish.*
 
-* Full Stack Development — ITBA
+<p>
+  <img src="assets/projects/vaciamiento-desktop.webp" width="74%" alt="Vaciamiento street scene with the main character">
+</p>
 
----
+**Stack:** React · Vite · JavaScript · Canvas 2D
 
-<!-- ===================== 8. CAREER GOALS ===================== -->
+**[🎮 Play it](https://vaciamiento-rpg.pages.dev)** · **[💻 Code](https://github.com/Ticran/runner-game)**
 
-## 🎯 Career Goals
+</details>
 
-I'm looking for **Junior or Trainee** opportunities in web development, where I can gain professional experience, contribute to real projects and continue developing my technical skills.
+## `$ cat stack.txt`
 
-**Areas of interest:** Web Development · Frontend · Backend · Full Stack
+| | |
+| --- | --- |
+| **Languages** | ![JavaScript, TypeScript, HTML, CSS](https://skillicons.dev/icons?i=js,ts,html,css) |
+| **Frontend** | ![React, Vite, Tailwind CSS](https://skillicons.dev/icons?i=react,vite,tailwind) |
+| **Backend** | ![Node.js, Express](https://skillicons.dev/icons?i=nodejs,express) <br> ![REST APIs](https://img.shields.io/badge/REST_APIs-30363d?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| **Databases** | ![MongoDB, PostgreSQL](https://skillicons.dev/icons?i=mongodb,postgres) |
+| **Services** | ![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) |
+| **Deploy** | ![Vercel, Cloudflare](https://skillicons.dev/icons?i=vercel,cloudflare) <br> ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) |
+| **Tools** | ![Git, GitHub, npm, Linux, Vitest](https://skillicons.dev/icons?i=git,github,npm,linux,vitest) |
 
-**Technologies of interest:** JavaScript · React · Node.js · Express.js · MongoDB · REST APIs
-
----
-
-<!-- ===================== 9. CONTACT ===================== -->
-
-## 📫 Contact
-
-|              |                                                                                                     |
-| ------------ | --------------------------------------------------------------------------------------------------- |
-| **LinkedIn** | [linkedin.com/in/cristian-andrada-a5706a31](https://www.linkedin.com/in/cristian-andrada-a5706a31b) |
-| **Email**    | [candrada803@gmail.com](mailto:candrada803@gmail.com)                                               |
-
----
-
-<!-- ===================== 10. FOOTER ===================== -->
+## `$ ./contact.sh`
 
 <p align="center">
-  Open to opportunities and always looking to keep learning.
+  Have a project or a Junior role? <a href="mailto:candrada803@gmail.com">Write to me</a>.
 </p>
